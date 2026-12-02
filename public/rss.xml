@@ -8,6 +8,13 @@
     <atom:link href="https://www.coloso-kr.blog/rss.xml" rel="self" type="application/rss+xml" />
     
     <item>
+      <title><![CDATA[중고급 디저트 Class]]></title>
+      <link>https://coloso-kr-blog.vercel.app/patissierclass-advanceddessert-baking-261201/</link>
+      <guid>https://coloso-kr-blog.vercel.app/patissierclass-advanceddessert-baking-261201/</guid>
+      <pubDate>Tue, 01 Dec 2026 08:37:38 GMT</pubDate>
+      <description><![CDATA[중고급 디저트 Class 강의 정보 및 실무 노하우 리뷰]]></description>
+    </item>
+    <item>
       <title><![CDATA[유행을 타지 않는 겉바속촉 스테디셀러 쿠키]]></title>
       <link>https://coloso-kr-blog.vercel.app/patissier-kimsejung2-cookie-261127/</link>
       <guid>https://coloso-kr-blog.vercel.app/patissier-kimsejung2-cookie-261127/</guid>
@@ -209,13 +216,6 @@
       <guid>https://coloso-kr-blog.vercel.app/commerce-soyyeonnam-milkit-261112/</guid>
       <pubDate>Thu, 12 Nov 2026 08:37:18 GMT</pubDate>
       <description><![CDATA[매장에서 바로 시작하는 밀키트 제조 및 판매 전략 강의 정보 및 실무 노하우 리뷰]]></description>
-    </item>
-    <item>
-      <title><![CDATA[디자인 멀티플레이어를 위한 접근법]]></title>
-      <link>https://coloso-kr-blog.vercel.app/graphicdesign-parkyoungha-generalist-261112/</link>
-      <guid>https://coloso-kr-blog.vercel.app/graphicdesign-parkyoungha-generalist-261112/</guid>
-      <pubDate>Thu, 12 Nov 2026 02:32:46 GMT</pubDate>
-      <description><![CDATA[디자인 멀티플레이어를 위한 접근법 강의 정보 및 실무 노하우 리뷰]]></description>
     </item>
   </channel>
 </rss>
