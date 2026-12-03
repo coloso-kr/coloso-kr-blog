@@ -8,6 +8,13 @@
     <atom:link href="https://www.coloso-kr.blog/rss.xml" rel="self" type="application/rss+xml" />
     
     <item>
+      <title><![CDATA[3D일러스트 입문자들을 위한 C4D & 랜더링 핵심 공략서]]></title>
+      <link>https://coloso-kr-blog.vercel.app/3dillustrator-smileyjo-3dillustration-261203/</link>
+      <guid>https://coloso-kr-blog.vercel.app/3dillustrator-smileyjo-3dillustration-261203/</guid>
+      <pubDate>Thu, 03 Dec 2026 02:32:47 GMT</pubDate>
+      <description><![CDATA[3D일러스트 입문자들을 위한 C4D & 랜더링 핵심 공략서 강의 정보 및 실무 노하우 리뷰]]></description>
+    </item>
+    <item>
       <title><![CDATA[매력적인 세계관의 일본풍 풍경 디자인]]></title>
       <link>https://coloso-kr-blog.vercel.app/illustrator-poti-illustration-261202/</link>
       <guid>https://coloso-kr-blog.vercel.app/illustrator-poti-illustration-261202/</guid>
@@ -209,13 +216,6 @@
       <guid>https://coloso-kr-blog.vercel.app/hairconsultant-hwanghyunjin-hair-261114/</guid>
       <pubDate>Sat, 14 Nov 2026 05:45:23 GMT</pubDate>
       <description><![CDATA[단골과 매출을 올려줄 헤어디자이너 맞춤형 세일즈 교육 강의 정보 및 실무 노하우 리뷰]]></description>
-    </item>
-    <item>
-      <title><![CDATA[배울수록 쉬워지는 생크림 케이크&디자인 스킬]]></title>
-      <link>https://coloso-kr-blog.vercel.app/patissier-kimranlee-review-261114/</link>
-      <guid>https://coloso-kr-blog.vercel.app/patissier-kimranlee-review-261114/</guid>
-      <pubDate>Sat, 14 Nov 2026 02:33:05 GMT</pubDate>
-      <description><![CDATA[배울수록 쉬워지는 생크림 케이크&디자인 스킬 강의 정보 및 실무 노하우 리뷰]]></description>
     </item>
   </channel>
 </rss>
