@@ -8,6 +8,13 @@
     <atom:link href="https://www.coloso-kr.blog/rss.xml" rel="self" type="application/rss+xml" />
     
     <item>
+      <title><![CDATA[포토샵과 애펙으로 제작하는 애니메이션&뮤직 비주얼라이저]]></title>
+      <link>https://coloso-kr-blog.vercel.app/motiongraphic-koinrush-2danimation-261204/</link>
+      <guid>https://coloso-kr-blog.vercel.app/motiongraphic-koinrush-2danimation-261204/</guid>
+      <pubDate>Fri, 04 Dec 2026 02:32:50 GMT</pubDate>
+      <description><![CDATA[포토샵과 애펙으로 제작하는 애니메이션&뮤직 비주얼라이저 강의 정보 및 실무 노하우 리뷰]]></description>
+    </item>
+    <item>
       <title><![CDATA[웹툰의 몰입도를 높이는 배경 연출 드로잉]]></title>
       <link>https://coloso-kr-blog.vercel.app/webtoon-sinsungho-webtoon-261203/</link>
       <guid>https://coloso-kr-blog.vercel.app/webtoon-sinsungho-webtoon-261203/</guid>
@@ -209,13 +216,6 @@
       <guid>https://coloso-kr-blog.vercel.app/interiordesign-kimjiyoung-interior-261116/</guid>
       <pubDate>Mon, 16 Nov 2026 02:32:50 GMT</pubDate>
       <description><![CDATA[B. house 인테리어 디자인 실무 클래스 - 영감에서 공간까지 강의 정보 및 실무 노하우 리뷰]]></description>
-    </item>
-    <item>
-      <title><![CDATA[카페 창업을 위한 필수 절차와 베스트 디저트 22종]]></title>
-      <link>https://coloso-kr-blog.vercel.app/patissier-kimdarae-cafe-261115/</link>
-      <guid>https://coloso-kr-blog.vercel.app/patissier-kimdarae-cafe-261115/</guid>
-      <pubDate>Sun, 15 Nov 2026 02:32:50 GMT</pubDate>
-      <description><![CDATA[카페 창업을 위한 필수 절차와 베스트 디저트 22종 강의 정보 및 실무 노하우 리뷰]]></description>
     </item>
   </channel>
 </rss>
