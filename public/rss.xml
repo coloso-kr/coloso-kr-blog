@@ -8,6 +8,13 @@
     <atom:link href="https://www.coloso-kr.blog/rss.xml" rel="self" type="application/rss+xml" />
     
     <item>
+      <title><![CDATA[세계관을 완성시키는 캐릭터 일러스트]]></title>
+      <link>https://coloso-kr-blog.vercel.app/illustrator-gharliera-illustration-261204/</link>
+      <guid>https://coloso-kr-blog.vercel.app/illustrator-gharliera-illustration-261204/</guid>
+      <pubDate>Fri, 04 Dec 2026 08:37:28 GMT</pubDate>
+      <description><![CDATA[세계관을 완성시키는 캐릭터 일러스트 강의 정보 및 실무 노하우 리뷰]]></description>
+    </item>
+    <item>
       <title><![CDATA[메타볼 모델링으로 쉽고 재미있게 시작하는 블렌더 디지털 아트]]></title>
       <link>https://coloso-kr-blog.vercel.app/blender-jangmyungsik-blender-261204/</link>
       <guid>https://coloso-kr-blog.vercel.app/blender-jangmyungsik-blender-261204/</guid>
@@ -209,13 +216,6 @@
       <guid>https://coloso-kr-blog.vercel.app/hairdesigner-songsaem-menshair-261116/</guid>
       <pubDate>Mon, 16 Nov 2026 08:37:17 GMT</pubDate>
       <description><![CDATA[남성 고객의 단점을 커버하는 15가지 커트 솔루션 강의 정보 및 실무 노하우 리뷰]]></description>
-    </item>
-    <item>
-      <title><![CDATA[억대 매출을 위한 1인 식당 창업 실전서]]></title>
-      <link>https://coloso-kr-blog.vercel.app/commerce-justcooking-restaurant-261116/</link>
-      <guid>https://coloso-kr-blog.vercel.app/commerce-justcooking-restaurant-261116/</guid>
-      <pubDate>Mon, 16 Nov 2026 05:45:19 GMT</pubDate>
-      <description><![CDATA[억대 매출을 위한 1인 식당 창업 실전서 강의 정보 및 실무 노하우 리뷰]]></description>
     </item>
   </channel>
 </rss>
