@@ -8,6 +8,13 @@
     <atom:link href="https://www.coloso-kr.blog/rss.xml" rel="self" type="application/rss+xml" />
     
     <item>
+      <title><![CDATA[투명한 채색 표현에 필요한 컬러링 핵심 스킬]]></title>
+      <link>https://coloso-kr-blog.vercel.app/illustrator-solraka-illustration-261205/</link>
+      <guid>https://coloso-kr-blog.vercel.app/illustrator-solraka-illustration-261205/</guid>
+      <pubDate>Sat, 05 Dec 2026 02:32:59 GMT</pubDate>
+      <description><![CDATA[투명한 채색 표현에 필요한 컬러링 핵심 스킬 강의 정보 및 실무 노하우 리뷰]]></description>
+    </item>
+    <item>
       <title><![CDATA[세계관을 완성시키는 캐릭터 일러스트]]></title>
       <link>https://coloso-kr-blog.vercel.app/illustrator-gharliera-illustration-261204/</link>
       <guid>https://coloso-kr-blog.vercel.app/illustrator-gharliera-illustration-261204/</guid>
@@ -209,13 +216,6 @@
       <guid>https://coloso-kr-blog.vercel.app/patissier-leesanghwa-pastry-261117/</guid>
       <pubDate>Tue, 17 Nov 2026 02:32:59 GMT</pubDate>
       <description><![CDATA[쉽게 만들어 예쁘게 파는 디저트 레시피 강의 정보 및 실무 노하우 리뷰]]></description>
-    </item>
-    <item>
-      <title><![CDATA[남성 고객의 단점을 커버하는 15가지 커트 솔루션]]></title>
-      <link>https://coloso-kr-blog.vercel.app/hairdesigner-songsaem-menshair-261116/</link>
-      <guid>https://coloso-kr-blog.vercel.app/hairdesigner-songsaem-menshair-261116/</guid>
-      <pubDate>Mon, 16 Nov 2026 08:37:17 GMT</pubDate>
-      <description><![CDATA[남성 고객의 단점을 커버하는 15가지 커트 솔루션 강의 정보 및 실무 노하우 리뷰]]></description>
     </item>
   </channel>
 </rss>
