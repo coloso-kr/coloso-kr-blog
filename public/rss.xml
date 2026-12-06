@@ -8,6 +8,13 @@
     <atom:link href="https://www.coloso-kr.blog/rss.xml" rel="self" type="application/rss+xml" />
     
     <item>
+      <title><![CDATA[C4D로 만드는 반실사 캐릭터 모션그래픽]]></title>
+      <link>https://coloso-kr-blog.vercel.app/motiongraphic-kimdayoung-c4d-261205/</link>
+      <guid>https://coloso-kr-blog.vercel.app/motiongraphic-kimdayoung-c4d-261205/</guid>
+      <pubDate>Sat, 05 Dec 2026 05:45:41 GMT</pubDate>
+      <description><![CDATA[C4D로 만드는 반실사 캐릭터 모션그래픽 강의 정보 및 실무 노하우 리뷰]]></description>
+    </item>
+    <item>
       <title><![CDATA[투명한 채색 표현에 필요한 컬러링 핵심 스킬]]></title>
       <link>https://coloso-kr-blog.vercel.app/illustrator-solraka-illustration-261205/</link>
       <guid>https://coloso-kr-blog.vercel.app/illustrator-solraka-illustration-261205/</guid>
@@ -209,13 +216,6 @@
       <guid>https://coloso-kr-blog.vercel.app/patissier-pyeounheakyeoung-drinks-261117/</guid>
       <pubDate>Tue, 17 Nov 2026 05:45:16 GMT</pubDate>
       <description><![CDATA[홀과 배달로 사계절 활용 가능한 27가지 음료 레시피 강의 정보 및 실무 노하우 리뷰]]></description>
-    </item>
-    <item>
-      <title><![CDATA[쉽게 만들어 예쁘게 파는 디저트 레시피]]></title>
-      <link>https://coloso-kr-blog.vercel.app/patissier-leesanghwa-pastry-261117/</link>
-      <guid>https://coloso-kr-blog.vercel.app/patissier-leesanghwa-pastry-261117/</guid>
-      <pubDate>Tue, 17 Nov 2026 02:32:59 GMT</pubDate>
-      <description><![CDATA[쉽게 만들어 예쁘게 파는 디저트 레시피 강의 정보 및 실무 노하우 리뷰]]></description>
     </item>
   </channel>
 </rss>
