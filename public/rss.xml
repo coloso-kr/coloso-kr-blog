@@ -8,6 +8,13 @@
     <atom:link href="https://www.coloso-kr.blog/rss.xml" rel="self" type="application/rss+xml" />
     
     <item>
+      <title><![CDATA[The Best of Honeybee Cakes]]></title>
+      <link>https://coloso-kr-blog.vercel.app/patissier-choeunjung-advanceddessert-261206/</link>
+      <guid>https://coloso-kr-blog.vercel.app/patissier-choeunjung-advanceddessert-261206/</guid>
+      <pubDate>Sun, 06 Dec 2026 08:37:32 GMT</pubDate>
+      <description><![CDATA[The Best of Honeybee Cakes 강의 정보 및 실무 노하우 리뷰]]></description>
+    </item>
+    <item>
       <title><![CDATA[C4D로 만드는 반실사 캐릭터 모션그래픽]]></title>
       <link>https://coloso-kr-blog.vercel.app/motiongraphic-kimdayoung-c4d-261205/</link>
       <guid>https://coloso-kr-blog.vercel.app/motiongraphic-kimdayoung-c4d-261205/</guid>
@@ -209,13 +216,6 @@
       <guid>https://coloso-kr-blog.vercel.app/hairdesigner-haneung-review-261117/</guid>
       <pubDate>Tue, 17 Nov 2026 08:37:16 GMT</pubDate>
       <description><![CDATA[2030 여성 고객을 잡는 기장 별 웨이브펌 노하우 강의 정보 및 실무 노하우 리뷰]]></description>
-    </item>
-    <item>
-      <title><![CDATA[홀과 배달로 사계절 활용 가능한 27가지 음료 레시피]]></title>
-      <link>https://coloso-kr-blog.vercel.app/patissier-pyeounheakyeoung-drinks-261117/</link>
-      <guid>https://coloso-kr-blog.vercel.app/patissier-pyeounheakyeoung-drinks-261117/</guid>
-      <pubDate>Tue, 17 Nov 2026 05:45:16 GMT</pubDate>
-      <description><![CDATA[홀과 배달로 사계절 활용 가능한 27가지 음료 레시피 강의 정보 및 실무 노하우 리뷰]]></description>
     </item>
   </channel>
 </rss>
