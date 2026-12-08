@@ -8,6 +8,13 @@
     <atom:link href="https://www.coloso-kr.blog/rss.xml" rel="self" type="application/rss+xml" />
     
     <item>
+      <title><![CDATA[4계절을 담은 10가지 쇼트케이크 레시피]]></title>
+      <link>https://coloso-kr-blog.vercel.app/patissier-choiyoungji-daily-261208/</link>
+      <guid>https://coloso-kr-blog.vercel.app/patissier-choiyoungji-daily-261208/</guid>
+      <pubDate>Tue, 08 Dec 2026 05:45:17 GMT</pubDate>
+      <description><![CDATA[4계절을 담은 10가지 쇼트케이크 레시피 강의 정보 및 실무 노하우 리뷰]]></description>
+    </item>
+    <item>
       <title><![CDATA[블렌더로 마스터하는 Stylized 캐릭터, 디테일과 모션까지]]></title>
       <link>https://coloso-kr-blog.vercel.app/3dartist-zeen-blender-261208/</link>
       <guid>https://coloso-kr-blog.vercel.app/3dartist-zeen-blender-261208/</guid>
@@ -209,13 +216,6 @@
       <guid>https://coloso-kr-blog.vercel.app/marchrabbit-parkwanki-salad-261120/</guid>
       <pubDate>Fri, 20 Nov 2026 08:37:19 GMT</pubDate>
       <description><![CDATA[샐러드 전문점 창업/운영 실무 노하우와 17가지 핵심 레시피 강의 정보 및 실무 노하우 리뷰]]></description>
-    </item>
-    <item>
-      <title><![CDATA[경쟁력 있는 피칭을 위한 데모곡 제작&실전 협업 노하우]]></title>
-      <link>https://coloso-kr-blog.vercel.app/producer-nathan-kpop-261120/</link>
-      <guid>https://coloso-kr-blog.vercel.app/producer-nathan-kpop-261120/</guid>
-      <pubDate>Fri, 20 Nov 2026 02:33:04 GMT</pubDate>
-      <description><![CDATA[경쟁력 있는 피칭을 위한 데모곡 제작&실전 협업 노하우 강의 정보 및 실무 노하우 리뷰]]></description>
     </item>
   </channel>
 </rss>
