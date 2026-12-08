@@ -8,6 +8,13 @@
     <atom:link href="https://www.coloso-kr.blog/rss.xml" rel="self" type="application/rss+xml" />
     
     <item>
+      <title><![CDATA[올데이 브런치 맛집을 만드는 카페썸모어의 11가지 레시피]]></title>
+      <link>https://coloso-kr-blog.vercel.app/cafeconsultant-leejieun-cafe-261207/</link>
+      <guid>https://coloso-kr-blog.vercel.app/cafeconsultant-leejieun-cafe-261207/</guid>
+      <pubDate>Mon, 07 Dec 2026 05:45:27 GMT</pubDate>
+      <description><![CDATA[올데이 브런치 맛집을 만드는 카페썸모어의 11가지 레시피 강의 정보 및 실무 노하우 리뷰]]></description>
+    </item>
+    <item>
       <title><![CDATA[색다른 음료를 완성하는 카페다반의 콤부차 레시피 22종]]></title>
       <link>https://coloso-kr-blog.vercel.app/cafeconsultant-ohyangseon-kombucha-261207/</link>
       <guid>https://coloso-kr-blog.vercel.app/cafeconsultant-ohyangseon-kombucha-261207/</guid>
@@ -209,13 +216,6 @@
       <guid>https://coloso-kr-blog.vercel.app/hairdesigner-kangsungwoo-hair-261119/</guid>
       <pubDate>Thu, 19 Nov 2026 05:45:15 GMT</pubDate>
       <description><![CDATA[여성 헤어에 대해 말하다 강의 정보 및 실무 노하우 리뷰]]></description>
-    </item>
-    <item>
-      <title><![CDATA[우리카페 인기 메뉴가 되어줄 25가지 음료 레시피]]></title>
-      <link>https://coloso-kr-blog.vercel.app/patissier-shinsongi-cafe-261118/</link>
-      <guid>https://coloso-kr-blog.vercel.app/patissier-shinsongi-cafe-261118/</guid>
-      <pubDate>Wed, 18 Nov 2026 05:45:16 GMT</pubDate>
-      <description><![CDATA[우리카페 인기 메뉴가 되어줄 25가지 음료 레시피 강의 정보 및 실무 노하우 리뷰]]></description>
     </item>
   </channel>
 </rss>
