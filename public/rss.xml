@@ -8,6 +8,13 @@
     <atom:link href="https://www.coloso-kr.blog/rss.xml" rel="self" type="application/rss+xml" />
     
     <item>
+      <title><![CDATA[영감에서 탄생하는 원형들의 시그니처 케이크]]></title>
+      <link>https://coloso-kr-blog.vercel.app/patissier-kimjina-wonhyeongdeul-261215/</link>
+      <guid>https://coloso-kr-blog.vercel.app/patissier-kimjina-wonhyeongdeul-261215/</guid>
+      <pubDate>Tue, 15 Dec 2026 02:32:49 GMT</pubDate>
+      <description><![CDATA[영감에서 탄생하는 원형들의 시그니처 케이크 강의 정보 및 실무 노하우 리뷰]]></description>
+    </item>
+    <item>
       <title><![CDATA[더 샌드박스 크리에이터 공식 입문 가이드]]></title>
       <link>https://coloso-kr-blog.vercel.app/metaverse-joomay-voxel-261214/</link>
       <guid>https://coloso-kr-blog.vercel.app/metaverse-joomay-voxel-261214/</guid>
@@ -209,13 +216,6 @@
       <guid>https://coloso-kr-blog.vercel.app/illustrator-silencegirl-illustration-261126/</guid>
       <pubDate>Thu, 26 Nov 2026 05:45:32 GMT</pubDate>
       <description><![CDATA[입체감과 분위기 중심의 캐주얼 일러스트 노하우 강의 정보 및 실무 노하우 리뷰]]></description>
-    </item>
-    <item>
-      <title><![CDATA[기초부터 고급까지 한 번에, 마카롱의 정석]]></title>
-      <link>https://coloso-kr-blog.vercel.app/patissier-kangsukgi2-macaron-261125/</link>
-      <guid>https://coloso-kr-blog.vercel.app/patissier-kangsukgi2-macaron-261125/</guid>
-      <pubDate>Wed, 25 Nov 2026 08:37:35 GMT</pubDate>
-      <description><![CDATA[기초부터 고급까지 한 번에, 마카롱의 정석 강의 정보 및 실무 노하우 리뷰]]></description>
     </item>
   </channel>
 </rss>
