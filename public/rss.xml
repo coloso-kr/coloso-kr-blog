@@ -8,6 +8,13 @@
     <atom:link href="https://www.coloso-kr.blog/rss.xml" rel="self" type="application/rss+xml" />
     
     <item>
+      <title><![CDATA[취업부터 실무까지 2D 애니메이션 원화 클래스]]></title>
+      <link>https://coloso-kr-blog.vercel.app/2danimation-parkmin-animation-261217/</link>
+      <guid>https://coloso-kr-blog.vercel.app/2danimation-parkmin-animation-261217/</guid>
+      <pubDate>Thu, 17 Dec 2026 05:45:19 GMT</pubDate>
+      <description><![CDATA[취업부터 실무까지 2D 애니메이션 원화 클래스 강의 정보 및 실무 노하우 리뷰]]></description>
+    </item>
+    <item>
       <title><![CDATA[감정과 분위기를 매력적으로 전달하는 로맨스씬 연출법]]></title>
       <link>https://coloso-kr-blog.vercel.app/webtoon-ramjak-romance-261216/</link>
       <guid>https://coloso-kr-blog.vercel.app/webtoon-ramjak-romance-261216/</guid>
@@ -209,13 +216,6 @@
       <guid>https://coloso-kr-blog.vercel.app/patissierclass-advanceddessert-baking-261201/</guid>
       <pubDate>Tue, 01 Dec 2026 08:37:38 GMT</pubDate>
       <description><![CDATA[중고급 디저트 Class 강의 정보 및 실무 노하우 리뷰]]></description>
-    </item>
-    <item>
-      <title><![CDATA[유행을 타지 않는 겉바속촉 스테디셀러 쿠키]]></title>
-      <link>https://coloso-kr-blog.vercel.app/patissier-kimsejung2-cookie-261127/</link>
-      <guid>https://coloso-kr-blog.vercel.app/patissier-kimsejung2-cookie-261127/</guid>
-      <pubDate>Fri, 27 Nov 2026 02:32:55 GMT</pubDate>
-      <description><![CDATA[유행을 타지 않는 겉바속촉 스테디셀러 쿠키 강의 정보 및 실무 노하우 리뷰]]></description>
     </item>
   </channel>
 </rss>
